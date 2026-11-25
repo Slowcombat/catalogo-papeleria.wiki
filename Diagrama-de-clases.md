@@ -1,2 +1,1 @@
-
-<img width="530" height="337" alt="Diagrama de clases Modelo de Negocio" src="https://github.com/user-attachments/assets/61f49ed9-1d0e-4f7d-8c88-8da722808a3c" />
+<img width="1600" height="383" alt="Modelo" src="https://github.com/user-attachments/assets/08f92fa5-6451-4ff3-addd-0be562b54daa" />
